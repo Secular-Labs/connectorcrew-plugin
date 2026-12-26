@@ -1,6 +1,6 @@
 ---
-name: check
-description: Test a live MCP connector in one run against the Claude, ChatGPT and Microsoft Copilot directory rules, sign-in, protocol, tool descriptions and security basics, and list what to fix first. Use when someone asks to check, test, score or re-check an MCP server or connector, or asks why a directory rejected it. It changes nothing. To check, fix and prepare in one go, use the complete skill.
+name: check-connector
+description: Test a live MCP connector in one run against the Claude, ChatGPT and Microsoft Copilot directory rules, sign-in, protocol, tool descriptions and security basics, and list what to fix first. Use when someone asks to check, test, score or re-check an MCP server or connector, or asks why a directory rejected it. It changes nothing. To check, fix and prepare in one go, use the get-connector-ready skill.
 ---
 
 # Check a connector
@@ -28,7 +28,7 @@ Write one report, not five. Keep the results' own labels: Pass, Fail, Worth fixi
 
 After a single check, give the result, its fix list and the check time only.
 
-Offer the `fix` skill when the connector's source code is open in this session.
+Offer the `fix-connector` skill when the connector's source code is open in this session.
 
 ## Check time
 

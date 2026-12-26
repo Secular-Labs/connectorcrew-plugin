@@ -2,12 +2,21 @@
   "name": "connectorcrew-com",
   "displayName": "ConnectorCrew.com",
   "version": "1.0.0",
-  "description": "Get an MCP connector ready for the Claude, ChatGPT and Microsoft Copilot directories in one run: check it, fix the findings in your code, check again and write the listing text. You approve once, and nothing is deployed or submitted for you. Uses ConnectorCrew.com's free read-only checks.",
-  "author": { "name": "ConnectorCrew.com by Secular Labs", "url": "https://connectorcrew.com" },
+  "description": "Get your MCP connector ready for the Claude, ChatGPT and Copilot directories: check it, fix it and write the listing.",
+  "author": {
+    "name": "ConnectorCrew.com by Secular Labs",
+    "url": "https://connectorcrew.com"
+  },
   "homepage": "https://connectorcrew.com",
   "repository": "https://github.com/Secular-Labs/connectorcrew-plugin",
   "license": "MIT",
-  "keywords": ["mcp", "connector", "directory", "submission", "oauth"],
+  "keywords": [
+    "mcp",
+    "connector",
+    "directory",
+    "submission",
+    "oauth"
+  ],
   "documentationUrl": "https://connectorcrew.com/faq",
   "supportUrl": "https://connectorcrew.com/contact",
   "privacyPolicyUrl": "https://connectorcrew.com/privacy",

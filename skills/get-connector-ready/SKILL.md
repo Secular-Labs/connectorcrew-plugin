@@ -1,11 +1,11 @@
 ---
-name: complete
-description: Take an MCP connector through check, fix, re-check and listing text in one run, after one yes at the start. Checks it against the Claude, ChatGPT and Microsoft Copilot directory rules, fixes the findings in the user's own code and writes the submission text. Use when someone asks for a complete run, or asks to get a connector or MCP server ready for a directory, fix everything, or do it all in one go. For a check alone, use the check skill.
+name: get-connector-ready
+description: Take an MCP connector through check, fix, re-check and listing text in one run, after one yes at the start. Checks it against the Claude, ChatGPT and Microsoft Copilot directory rules, fixes the findings in the user's own code and writes the submission text. Use when someone asks for a complete run, or asks to get a connector or MCP server ready for a directory, fix everything, or do it all in one go. For a check alone, use the check-connector skill.
 ---
 
 # Complete run
 
-Four steps, one yes, one report: check, fix, check the new definitions, write the listing text. The `check`, `fix` and `prepare` skills hold the detail of each step. Where they say something else, this page wins.
+Four steps, one yes, one report: check, fix, check the new definitions, write the listing text. The `check-connector`, `fix-connector` and `prepare-listing` skills hold the detail of each step. Where they say something else, this page wins.
 
 ## Before the yes
 
@@ -68,6 +68,6 @@ If a step fails, try it once more, then carry on with the steps that do not need
 5. **Decisions for you**: renames, splits, sign-in, policy pages, "Worth fixing" items that were left, and anything only the owner knows.
 6. **Tests**: the command and its result, or "not run" and why. Add: "ConnectorCrew.com reads the tool definitions and never calls a tool, so its checks do not show that each tool works."
 7. **Next**: review the changes and deploy them yourself. Then say "check it again", with the address if it is new.
-8. **Check time**: the "Checked by ConnectorCrew.com on ..." line of the last check of the connector or its definitions, copied exactly. The rule in `check` about the earliest time is for a full check only. If no result gave one, say that the results gave no check time. Never write a time yourself, and never change "Checked" to "Verified" or "Certified".
+8. **Check time**: the "Checked by ConnectorCrew.com on ..." line of the last check of the connector or its definitions, copied exactly. The rule in `check-connector` about the earliest time is for a full check only. If no result gave one, say that the results gave no check time. Never write a time yourself, and never change "Checked" to "Verified" or "Certified".
 
 A pass is not a certification or an approval. Each directory makes its own decision.

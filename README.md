@@ -13,11 +13,11 @@ You get one report. Nothing is committed, deployed or submitted, and no tool is 
 
 ## Skills
 
-- **complete**: all four steps above in one run.
-- **plan**: is a connector worth building for this website, and what could it offer?
-- **check**: test a live connector in one run: directory rules, sign-in, protocol, tool descriptions and security basics. You get one report with what to fix first and the time of the check. Ask again after a change to see before and after.
-- **fix**: correct tool names, descriptions, markings and error messages in the connector's source code.
-- **prepare**: write the listing text, example prompts and reviewer steps for a submission.
+- **get-connector-ready**: all four steps above in one run.
+- **plan-connector**: is a connector worth building for this website, and what could it offer?
+- **check-connector**: test a live connector in one run: directory rules, sign-in, protocol, tool descriptions and security basics. You get one report with what to fix first and the time of the check. Ask again after a change to see before and after.
+- **fix-connector**: correct tool names, descriptions, markings and error messages in the connector's source code.
+- **prepare-listing**: write the listing text, example prompts and reviewer steps for a submission.
 
 ## Try it
 

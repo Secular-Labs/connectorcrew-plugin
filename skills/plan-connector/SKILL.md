@@ -1,5 +1,5 @@
 ---
-name: plan
+name: plan-connector
 description: Work out whether a company or product should have an MCP connector, and what it should offer. Use when someone asks if they need a connector, what tools it could have, or how to start one for their website, app or API.
 ---
 
@@ -13,7 +13,7 @@ description: Work out whether a company or product should have an MCP connector,
    - One sentence: is a connector worth building, and which kind.
    - A table of three to eight possible tools: name, what a user would ask, reads or changes data.
    - What is missing before a directory would list it.
-   - The next step. If they already have a connector address, that is the `check` skill.
+   - The next step. If they already have a connector address, that is the `check-connector` skill.
 
 The readiness check is a first look from public pages. Say so, and mark every tool idea as a suggestion until the owner confirms the product can do it. Do not promise that a directory will accept the connector.
 

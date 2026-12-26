@@ -1,5 +1,5 @@
 ---
-name: prepare
+name: prepare-listing
 description: Prepare the text and evidence needed to submit an MCP connector to the Claude directory, the ChatGPT directory or the official MCP Registry. Use when someone asks how to submit, list or publish a connector, or wants listing copy, a server.json file or a submission checklist.
 ---
 

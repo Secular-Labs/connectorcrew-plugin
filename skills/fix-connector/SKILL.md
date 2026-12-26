@@ -1,5 +1,5 @@
 ---
-name: fix
+name: fix-connector
 description: Fix an MCP connector's tool names, titles, descriptions, read-only and destructive markings, input schemas and error messages in its source code so it meets directory rules. Use after a connector check, or when someone asks to fix a rejected or failing MCP server.
 ---
 
@@ -7,7 +7,7 @@ description: Fix an MCP connector's tool names, titles, descriptions, read-only 
 
 This skill needs the connector's source code in the session. Without it, give the exact replacement text for the owner to paste.
 
-1. Start from a check result. If there is none and the connector is live, use the `check` skill first.
+1. Start from a check result. If there is none and the connector is live, use the `check-connector` skill first.
 2. Find where the tools are defined. Read each tool's code before you change its description or markings, because both must match what the code does.
 3. Make the smallest change for each finding:
    - Add a `title`, and set `readOnlyHint`, `destructiveHint` and `openWorldHint` to true or false from what the code does, never from the tool's name. Compare every tool with its code, also where the check says Pass, because the check reads words and not code.
