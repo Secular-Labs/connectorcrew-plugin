@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "connectorcrew": {
+      "type": "http",
+      "url": "https://connectorcrew.com/mcp"
+    }
+  }
+}
