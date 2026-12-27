@@ -17,4 +17,4 @@ description: Work out whether a company or product should have an MCP connector,
 
 The readiness check is a first look from public pages. Say so, and mark every tool idea as a suggestion until the owner confirms the product can do it. Do not promise that a directory will accept the connector.
 
-When a result ends with a "Checked by ConnectorCrew.com on ..." line, copy it under that result. Never write a check time yourself.
+When a result ends with a line that starts with "Checked by" and gives a date and time, copy it under that result. Never write a check time yourself.
