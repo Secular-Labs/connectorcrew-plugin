@@ -19,6 +19,13 @@ You get one report. Nothing is committed, deployed or submitted, and no tool is 
 - **fix-connector**: correct tool names, descriptions, markings and error messages in the connector's source code.
 - **prepare-listing**: write the listing text, example prompts and reviewer steps for a submission.
 
+## How to add it
+
+- In Claude: open the plugins page, find ConnectorCrew.com in the plugin directory and add it.
+- In Claude Code: add ConnectorCrew.com from the plugin directory in the same way.
+
+The plugin uses the ConnectorCrew.com connector, which is added with it.
+
 ## Try it
 
 - "Do a complete run on my connector, https://mcp.example.com/mcp."

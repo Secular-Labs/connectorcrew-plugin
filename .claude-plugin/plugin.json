@@ -1,7 +1,7 @@
 {
   "name": "connectorcrew-com",
   "displayName": "ConnectorCrew.com: MCP Server Check, Fix and Directory Readiness",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Get your MCP connector ready for the Claude, ChatGPT and Copilot directories: check it, fix it and write the listing.",
   "author": {
     "name": "ConnectorCrew.com by Secular Labs",

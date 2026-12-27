@@ -19,6 +19,7 @@ Write one report, not five. Keep the results' own labels: Pass, Fail, Worth fixi
 1. **Overall**, one line, using the first rule that fits:
    - Any Fail: "Fix N things first". If a check did not finish, add "N of 5 checks finished".
    - Any check that did not finish: "Not complete: N of 5 checks finished". Never call this a pass.
+   - No rule failed but some items are Worth fixing: "No rule failed, N things worth fixing".
    - Otherwise: "Passes everything we could test", and the number of items left for a person.
 2. **Directories**, one line each for Claude, ChatGPT and Microsoft Copilot: the label and the main reason.
 3. **Fix list**, numbered, every Fail first and then Worth fixing. Merge the same problem from several checks into one item, and name the directories it affects. Each item says what is wrong, on which tool, and the exact change.
